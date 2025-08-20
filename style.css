@@ -194,3 +194,28 @@
     color: rgb(0, 0, 0);
     font-weight: 500;
 }
+
+@media (max-width: 600px) {
+    .header {
+        display: flex;
+        flex-direction: row;
+        margin-top: 25px;
+        margin-left: 7px;
+    }
+
+    .headline {
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .para {
+        max-width: 1000px
+    }
+    
+    .footer {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
